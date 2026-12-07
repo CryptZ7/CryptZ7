@@ -2,7 +2,7 @@
 
 # Hi, I'm Yash Koli
 
-### Exploring AI, language, and the web.
+### Exploring AI, Machine Learning and Cybersecurity
 
 [Explore my repositories](https://github.com/CryptZ7?tab=repositories)
 
