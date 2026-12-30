@@ -12,7 +12,7 @@
 
 ## On my GitHub
 
-A collection of coursework and explorations in text classification, machine learning evaluation, and web development.
+Selected projects in game development, text classification, and machine learning evaluation.
 
 ### AI text detection
 [CS747-AI-Text-Detection](https://github.com/CryptZ7/CS747-AI-Text-Detection)
@@ -28,10 +28,12 @@ A fork of a hate speech detection project combining a TensorFlow LSTM model, a F
 
 **In the repository:** TensorFlow · Flask · browser extensions · NLP
 
-### Web development coursework
-[SWE 645 assignment](https://github.com/CryptZ7/Swe645Assignment1)
+### Dystopian
+[View the game](https://github.com/CryptZ7/dystopian) · [Windows releases](https://github.com/CryptZ7/dystopian/releases)
 
-HTML coursework and web development practice.
+Fight android sentinels on a broken railway above an abandoned city. Read the rings around each enemy to time your dodges, then dash in for a sword strike.
+
+**In the repository:** C# · .NET Framework 4.8 · game development
 
 ---
 
